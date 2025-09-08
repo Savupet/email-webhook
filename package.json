@@ -1,0 +1,14 @@
+{
+  "name": "email-webhook",
+  "version": "1.0.0",
+  "description": "Webhook to receive AI call summaries from Vapi and send via email",
+  "main": "send_email_webhook.js",
+  "scripts": {
+    "start": "node send_email_webhook.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "body-parser": "^1.20.2",
+    "nodemailer": "^6.9.4"
+  }
+}
